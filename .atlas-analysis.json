@@ -1,0 +1,88 @@
+{
+  "projectType": "saas",
+  "projectName": "User Management System",
+  "projectDescription": "A full-stack application built with .NET 8 and Angular 20 for secure user management with JWT authentication.",
+  "theme": "mint",
+  "primaryColor": "#4F46E5",
+  "lightColor": "#818CF8",
+  "darkColor": "#3730A3",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "architecture/overview",
+              "architecture/clean-architecture",
+              "architecture/frontend-structure"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/docker",
+              "deployment/local-development",
+              "deployment/environment-variables"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/authentication",
+              "features/user-management",
+              "features/security"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Authentication",
+            "pages": [
+              "api/auth/login",
+              "api/auth/register"
+            ]
+          },
+          {
+            "group": "Users",
+            "pages": [
+              "api/users/get-all",
+              "api/users/get-by-id",
+              "api/users/create",
+              "api/users/update",
+              "api/users/delete"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "JWT-based authentication",
+    "CRUD operations for user management",
+    "Clean Architecture with CQRS pattern",
+    "Angular 20 standalone components",
+    "Full Docker containerization",
+    "SQLite database with Entity Framework Core"
+  ],
+  "publicApiSurface": [
+    "POST /api/auth/login",
+    "POST /api/auth/register",
+    "GET /api/users",
+    "GET /api/users/{id}",
+    "POST /api/users",
+    "PUT /api/users/{id}",
+    "DELETE /api/users/{id}"
+  ]
+}
